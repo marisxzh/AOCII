@@ -38,7 +38,7 @@
 
 set_global_assignment -name FAMILY "Cyclone II"
 set_global_assignment -name DEVICE AUTO
-set_global_assignment -name TOP_LEVEL_ENTITY DATA_PATH
+set_global_assignment -name TOP_LEVEL_ENTITY MIC1
 set_global_assignment -name ORIGINAL_QUARTUS_VERSION "13.0 SP1"
 set_global_assignment -name PROJECT_CREATION_TIME_DATE "07:31:26  MAY 26, 2026"
 set_global_assignment -name LAST_QUARTUS_VERSION "13.0 SP1"
@@ -101,8 +101,9 @@ set_global_assignment -name SOURCE_FILE teste_aula16.10
 set_global_assignment -name BDF_FILE MPC_GENERATOR.bdf
 set_global_assignment -name BDF_FILE CONTROL_UNIT.bdf
 set_global_assignment -name BSF_FILE ULA_8bits.bsf
+set_global_assignment -name BDF_FILE CPU.bdf
 set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
 set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
 set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
 set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
-set_global_assignment -name INCREMENTAL_VECTOR_INPUT_SOURCE "C:/Users/maris/OneDrive/Área de Trabalho/cefet 4/aocii/mariana_kaori/DATAPATH.vwf"
+set_global_assignment -name INCREMENTAL_VECTOR_INPUT_SOURCE "C:/Users/maris/OneDrive/Área de Trabalho/cefet 4/aocii/mariana_kaori/MIC1_iload_iadd.vwf"

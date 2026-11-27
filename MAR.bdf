@@ -241,19 +241,7 @@ applicable agreement for further details.
 	(pt 640 160)
 )
 (connector
-	(pt 744 192)
-	(pt 640 192)
-)
-(connector
-	(pt 640 160)
-	(pt 640 192)
-)
-(connector
 	(pt 744 208)
-	(pt 640 208)
-)
-(connector
-	(pt 640 192)
 	(pt 640 208)
 )
 (connector
@@ -297,5 +285,8 @@ applicable agreement for further details.
 	(pt 416 120)
 	(pt 168 120)
 )
-(junction (pt 640 192))
+(connector
+	(pt 640 160)
+	(pt 640 208)
+)
 (junction (pt 640 208))
