@@ -583,20 +583,8 @@ applicable agreement for further details.
 	(pt 208 208)
 )
 (connector
-	(text "IN_C[31..0]" (rect 0 208 57 220)(font "Arial" ))
-	(pt -8 224)
-	(pt 208 224)
-	(bus)
-)
-(connector
 	(pt -256 240)
 	(pt 208 240)
-)
-(connector
-	(text "DATA_IN[31..0]" (rect 0 240 77 252)(font "Arial" ))
-	(pt -8 256)
-	(pt 208 256)
-	(bus)
 )
 (connector
 	(pt 64 272)
@@ -622,6 +610,18 @@ applicable agreement for further details.
 (connector
 	(pt -480 576)
 	(pt -72 576)
+)
+(connector
+	(text "DATA_IN[31..0]" (rect 0 208 77 220)(font "Arial" ))
+	(pt -8 224)
+	(pt 208 224)
+	(bus)
+)
+(connector
+	(text "IN_C[31..0]" (rect 0 240 57 252)(font "Arial" ))
+	(pt -8 256)
+	(pt 208 256)
+	(bus)
 )
 (junction (pt -256 472))
 (junction (pt -480 528))
