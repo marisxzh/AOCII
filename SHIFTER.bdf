@@ -37,7 +37,7 @@ applicable agreement for further details.
 )
 (pin
 	(input)
-	(rect 104 216 272 232)
+	(rect 8 216 176 232)
 	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
 	(text "MIR[35..0]" (rect 5 0 56 12)(font "Arial" ))
 	(pt 168 8)
@@ -799,18 +799,6 @@ applicable agreement for further details.
 	(pt 816 168)
 )
 (connector
-	(pt 600 264)
-	(pt 456 264)
-)
-(connector
-	(pt 600 264)
-	(pt 600 304)
-)
-(connector
-	(pt 600 304)
-	(pt 656 304)
-)
-(connector
 	(pt 880 160)
 	(pt 904 160)
 	(bus)
@@ -856,12 +844,6 @@ applicable agreement for further details.
 	(bus)
 )
 (connector
-	(text "RIGHT[31..0]" (rect 600 248 666 260)(font "Arial" ))
-	(pt 608 264)
-	(pt 656 264)
-	(bus)
-)
-(connector
 	(pt 456 248)
 	(pt 656 248)
 )
@@ -871,25 +853,13 @@ applicable agreement for further details.
 	(bus)
 )
 (connector
-	(text "LEFT[31..0]" (rect 600 304 657 316)(font "Arial" ))
-	(pt 608 320)
-	(pt 656 320)
-	(bus)
-)
-(connector
-	(text "RIGH[30..0]" (rect 424 432 484 444)(font "Arial" ))
-	(pt 416 448)
-	(pt 472 448)
-	(bus)
-)
-(connector
-	(text "INPUT[31..1]" (rect 311 432 375 444)(font "Arial" ))
+	(text "INPUT[31..1]" (rect 287 432 351 444)(font "Arial" ))
 	(pt 368 448)
 	(pt 328 448)
 	(bus)
 )
 (connector
-	(text "INPUT[31]" (rect 320 480 371 492)(font "Arial" ))
+	(text "INPUT[31]" (rect 304 480 355 492)(font "Arial" ))
 	(pt 368 496)
 	(pt 312 496)
 )
@@ -899,7 +869,7 @@ applicable agreement for further details.
 	(pt 480 496)
 )
 (connector
-	(text "INPUT[23..0]" (rect 320 528 384 540)(font "Arial" ))
+	(text "INPUT[23..0]" (rect 280 528 344 540)(font "Arial" ))
 	(pt 368 544)
 	(pt 312 544)
 	(bus)
@@ -923,21 +893,6 @@ applicable agreement for further details.
 (connector
 	(pt 328 592)
 	(pt 368 592)
-)
-(connector
-	(pt 272 224)
-	(pt 296 224)
-	(bus)
-)
-(connector
-	(text "MIR[23]" (rect 329 208 367 220)(font "Arial" ))
-	(pt 360 224)
-	(pt 320 224)
-)
-(connector
-	(text "MIR22" (rect 332 224 363 236)(font "Arial" ))
-	(pt 360 240)
-	(pt 320 240)
 )
 (connector
 	(text "OUTPUT[31]" (rect 824 392 886 404)(font "Arial" ))
@@ -1143,4 +1098,49 @@ applicable agreement for further details.
 (connector
 	(pt 1136 920)
 	(pt 1264 920)
+)
+(connector
+	(text "RIGHT[30..0]" (rect 424 432 490 444)(font "Arial" ))
+	(pt 416 448)
+	(pt 472 448)
+	(bus)
+)
+(connector
+	(pt 176 224)
+	(pt 200 224)
+	(bus)
+)
+(connector
+	(text "LEFT[31..0]" (rect 576 304 633 316)(font "Arial" ))
+	(pt 656 320)
+	(pt 584 320)
+	(bus)
+)
+(connector
+	(pt 456 264)
+	(pt 568 264)
+)
+(connector
+	(pt 568 264)
+	(pt 568 304)
+)
+(connector
+	(pt 656 304)
+	(pt 568 304)
+)
+(connector
+	(text "RIGHT[31..0]" (rect 576 248 642 260)(font "Arial" ))
+	(pt 656 264)
+	(pt 584 264)
+	(bus)
+)
+(connector
+	(text "MIR[23]" (rect 289 208 327 220)(font "Arial" ))
+	(pt 360 224)
+	(pt 280 224)
+)
+(connector
+	(text "MIR[22]" (rect 292 224 330 236)(font "Arial" ))
+	(pt 360 240)
+	(pt 280 240)
 )

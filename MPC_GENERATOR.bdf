@@ -69,9 +69,25 @@ applicable agreement for further details.
 )
 (pin
 	(input)
-	(rect 40 112 208 128)
+	(rect -8 72 200 88)
+	(text "INPUT" (rect 165 0 193 10)(font "Arial" (font_size 6)))
+	(text "NEXT_ADDRESS[8..0]" (rect 5 0 118 12)(font "Arial" ))
+	(pt 208 8)
+	(drawing
+		(line (pt 124 12)(pt 149 12))
+		(line (pt 124 4)(pt 149 4))
+		(line (pt 153 8)(pt 208 8))
+		(line (pt 124 12)(pt 124 4))
+		(line (pt 149 4)(pt 153 8))
+		(line (pt 149 12)(pt 153 8))
+	)
+	(text "VCC" (rect 168 7 188 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(input)
+	(rect 40 144 208 160)
 	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
-	(text "MBR[7..0]" (rect 5 0 54 12)(font "Arial" ))
+	(text "JAM[2..0]" (rect 5 0 52 12)(font "Arial" ))
 	(pt 168 8)
 	(drawing
 		(line (pt 84 12)(pt 109 12))
@@ -85,9 +101,9 @@ applicable agreement for further details.
 )
 (pin
 	(input)
-	(rect 40 80 208 96)
+	(rect 40 112 208 128)
 	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
-	(text "MIR[35..0]" (rect 5 0 56 12)(font "Arial" ))
+	(text "MBR_IN[7..0]" (rect 5 0 73 12)(font "Arial" ))
 	(pt 168 8)
 	(drawing
 		(line (pt 84 12)(pt 109 12))
@@ -390,24 +406,9 @@ applicable agreement for further details.
 	(pt 176 184)
 )
 (connector
-	(text "MIR[25]" (rect 184 184 222 196)(font "Arial" ))
-	(pt 376 200)
-	(pt 176 200)
-)
-(connector
-	(text "MIR[35]" (rect 184 352 222 364)(font "Arial" ))
-	(pt 176 368)
-	(pt 520 368)
-)
-(connector
 	(text "Z" (rect 184 224 191 236)(font "Arial" ))
 	(pt 376 240)
 	(pt 176 240)
-)
-(connector
-	(text "MIR[24]" (rect 184 240 222 252)(font "Arial" ))
-	(pt 376 256)
-	(pt 176 256)
 )
 (connector
 	(pt 440 248)
@@ -464,17 +465,6 @@ applicable agreement for further details.
 	(pt 952 216)
 )
 (connector
-	(text "MBR[7..0]" (rect 184 472 233 484)(font "Arial" ))
-	(pt 176 488)
-	(pt 384 488)
-	(bus)
-)
-(connector
-	(text "MIR[26]" (rect 184 488 222 500)(font "Arial" ))
-	(pt 176 504)
-	(pt 384 504)
-)
-(connector
 	(pt 448 496)
 	(pt 624 496)
 	(bus)
@@ -487,12 +477,6 @@ applicable agreement for further details.
 (connector
 	(pt 472 512)
 	(pt 624 512)
-	(bus)
-)
-(connector
-	(text "MIR[34..27]" (rect 228 560 285 572)(font "Arial" ))
-	(pt 176 576)
-	(pt 472 576)
 	(bus)
 )
 (connector
@@ -544,8 +528,45 @@ applicable agreement for further details.
 	(bus)
 )
 (connector
-	(text "<<__$DEF_ALIAS3812>>" (rect 236 64 359 76)(font "Arial" )(invisible))
-	(pt 208 88)
-	(pt 304 88)
+	(text "NEXT_ADDRESS[7..0]" (rect 228 560 340 572)(font "Arial" ))
+	(pt 176 576)
+	(pt 472 576)
+	(bus)
+)
+(connector
+	(text "NEXT_ADDRESS[8]" (rect 176 352 275 364)(font "Arial" ))
+	(pt 176 368)
+	(pt 520 368)
+)
+(connector
+	(text "<<__$DEF_ALIAS3812>>" (rect 228 56 351 68)(font "Arial" )(invisible))
+	(pt 200 80)
+	(pt 296 80)
+	(bus)
+)
+(connector
+	(pt 208 152)
+	(pt 280 152)
+	(bus)
+)
+(connector
+	(text "JAM[0]" (rect 184 240 218 252)(font "Arial" ))
+	(pt 376 256)
+	(pt 176 256)
+)
+(connector
+	(text "JAM[1]" (rect 184 184 218 196)(font "Arial" ))
+	(pt 376 200)
+	(pt 176 200)
+)
+(connector
+	(text "JAM[2]" (rect 184 488 218 500)(font "Arial" ))
+	(pt 176 504)
+	(pt 384 504)
+)
+(connector
+	(text "MBR_IN[7..0]" (rect 184 472 251 484)(font "Arial" ))
+	(pt 176 488)
+	(pt 384 488)
 	(bus)
 )
