@@ -37,7 +37,7 @@ applicable agreement for further details.
 )
 (pin
 	(input)
-	(rect 88 224 288 240)
+	(rect 72 224 272 240)
 	(text "INPUT" (rect 157 0 185 10)(font "Arial" (font_size 6)))
 	(text "PROG_MEM_IN[7..0]" (rect 5 0 110 12)(font "Arial" ))
 	(pt 200 8)
@@ -85,7 +85,7 @@ applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect 1336 256 1555 272)
+	(rect 1472 232 1691 248)
 	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
 	(text "DATA_MEM_write_enable" (rect 90 0 213 12)(font "Arial" ))
 	(pt 0 8)
@@ -101,7 +101,7 @@ applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect 1344 200 1520 216)
+	(rect 1472 200 1648 216)
 	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
 	(text "MPC[8..0]" (rect 90 0 139 12)(font "Arial" ))
 	(pt 0 8)
@@ -117,7 +117,7 @@ applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect 1392 224 1568 240)
+	(rect 1704 216 1880 232)
 	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
 	(text "MIR[35..0]" (rect 90 0 141 12)(font "Arial" ))
 	(pt 0 8)
@@ -133,7 +133,7 @@ applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect 792 272 968 288)
+	(rect 824 280 1000 296)
 	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
 	(text "C_BUS[31..0]" (rect 90 0 158 12)(font "Arial" ))
 	(pt 0 8)
@@ -149,7 +149,7 @@ applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect 768 144 991 160)
+	(rect 824 120 1047 136)
 	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
 	(text "DATA_MEM_ADDR[31..0]" (rect 90 0 217 12)(font "Arial" ))
 	(pt 0 8)
@@ -165,7 +165,7 @@ applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect 768 160 982 176)
+	(rect 824 152 1038 168)
 	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
 	(text "DATA_MEM_OUT[31..0]" (rect 90 0 208 12)(font "Arial" ))
 	(pt 0 8)
@@ -181,7 +181,7 @@ applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect 784 192 960 208)
+	(rect 824 192 1000 208)
 	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
 	(text "PC[31..0]" (rect 90 0 137 12)(font "Arial" ))
 	(pt 0 8)
@@ -197,7 +197,7 @@ applicable agreement for further details.
 )
 (pin
 	(output)
-	(rect 784 224 960 240)
+	(rect 824 232 1000 248)
 	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
 	(text "MBR_OUT[7..0]" (rect 90 0 167 12)(font "Arial" ))
 	(pt 0 8)
@@ -318,7 +318,7 @@ applicable agreement for further details.
 	)
 )
 (symbol
-	(rect 1064 176 1264 304)
+	(rect 1136 176 1336 304)
 	(text "CONTROL_UNIT" (rect 5 0 95 14)(font "Arial" (font_size 8)))
 	(text "inst1" (rect 8 112 31 124)(font "Arial" ))
 	(port
@@ -375,123 +375,8 @@ applicable agreement for further details.
 	)
 )
 (connector
-	(pt 1264 208)
-	(pt 1344 208)
-	(bus)
-)
-(connector
-	(pt 1328 240)
-	(pt 1328 264)
-)
-(connector
-	(pt 1264 240)
-	(pt 1328 240)
-)
-(connector
-	(pt 1328 264)
-	(pt 1336 264)
-)
-(connector
-	(pt 1376 224)
-	(pt 1376 232)
-	(bus)
-)
-(connector
-	(pt 1392 232)
-	(pt 1376 232)
-	(bus)
-)
-(connector
 	(pt 504 152)
 	(pt 440 152)
-	(bus)
-)
-(connector
-	(pt 440 368)
-	(pt 440 152)
-	(bus)
-)
-(connector
-	(pt 1288 368)
-	(pt 440 368)
-	(bus)
-)
-(connector
-	(pt 1288 224)
-	(pt 1288 368)
-	(bus)
-)
-(connector
-	(pt 728 280)
-	(pt 792 280)
-	(bus)
-)
-(connector
-	(pt 728 152)
-	(pt 768 152)
-	(bus)
-)
-(connector
-	(pt 728 168)
-	(pt 768 168)
-	(bus)
-)
-(connector
-	(pt 728 200)
-	(pt 784 200)
-	(bus)
-)
-(connector
-	(pt 728 184)
-	(pt 1048 184)
-)
-(connector
-	(pt 1048 184)
-	(pt 1048 224)
-)
-(connector
-	(pt 1048 224)
-	(pt 1064 224)
-)
-(connector
-	(pt 728 216)
-	(pt 1040 216)
-)
-(connector
-	(pt 1040 240)
-	(pt 1040 216)
-)
-(connector
-	(pt 1040 240)
-	(pt 1064 240)
-)
-(connector
-	(pt 1064 256)
-	(pt 744 256)
-	(bus)
-)
-(connector
-	(pt 744 256)
-	(pt 744 232)
-	(bus)
-)
-(connector
-	(pt 488 200)
-	(pt 504 200)
-)
-(connector
-	(pt 288 232)
-	(pt 488 232)
-	(bus)
-)
-(connector
-	(pt 488 232)
-	(pt 488 216)
-	(bus)
-)
-(connector
-	(pt 488 216)
-	(pt 504 216)
 	(bus)
 )
 (connector
@@ -510,60 +395,202 @@ applicable agreement for further details.
 	(bus)
 )
 (connector
-	(pt 1064 208)
-	(pt 1056 208)
-)
-(connector
-	(pt 1056 104)
-	(pt 1056 208)
-)
-(connector
-	(pt 376 104)
-	(pt 1056 104)
-)
-(connector
-	(pt 376 104)
-	(pt 376 184)
-)
-(connector
-	(pt 488 200)
-	(pt 488 208)
-)
-(connector
-	(text "LOAD" (rect 282 192 311 204)(font "Arial" ))
-	(pt 272 208)
-	(pt 488 208)
-)
-(connector
-	(pt 1264 224)
-	(pt 1288 224)
+	(pt 728 200)
+	(pt 824 200)
 	(bus)
 )
 (connector
-	(text "MIR[35..0]" (rect 1298 208 1349 220)(font "Arial" ))
-	(pt 1288 224)
-	(pt 1376 224)
+	(pt 728 152)
+	(pt 784 152)
+	(bus)
+)
+(connector
+	(pt 784 152)
+	(pt 784 128)
+	(bus)
+)
+(connector
+	(pt 784 128)
+	(pt 824 128)
+	(bus)
+)
+(connector
+	(pt 1136 240)
+	(pt 1064 240)
+)
+(connector
+	(pt 728 184)
+	(pt 1088 184)
+)
+(connector
+	(pt 1088 184)
+	(pt 1088 224)
+)
+(connector
+	(pt 1136 224)
+	(pt 1088 224)
+)
+(connector
+	(pt 1136 208)
+	(pt 1112 208)
+)
+(connector
+	(pt 440 152)
+	(pt 440 40)
+	(bus)
+)
+(connector
+	(pt 1112 208)
+	(pt 1112 104)
+)
+(connector
+	(pt 728 168)
+	(pt 784 168)
+	(bus)
+)
+(connector
+	(pt 784 168)
+	(pt 784 160)
+	(bus)
+)
+(connector
+	(pt 824 160)
+	(pt 784 160)
+	(bus)
+)
+(connector
+	(pt 728 280)
+	(pt 784 280)
+	(bus)
+)
+(connector
+	(pt 1128 256)
+	(pt 1128 264)
+	(bus)
+)
+(connector
+	(pt 1136 256)
+	(pt 1128 256)
+	(bus)
+)
+(connector
+	(pt 1128 264)
+	(pt 784 264)
 	(bus)
 )
 (connector
 	(pt 728 232)
-	(pt 744 232)
-	(bus)
-)
-(connector
-	(pt 744 232)
 	(pt 784 232)
 	(bus)
 )
 (connector
-	(text "CLOCK" (rect 282 168 319 180)(font "Arial" ))
-	(pt 272 184)
-	(pt 376 184)
+	(pt 784 240)
+	(pt 824 240)
+	(bus)
 )
 (connector
-	(pt 376 184)
+	(pt 784 232)
+	(pt 784 240)
+	(bus)
+)
+(connector
+	(pt 784 240)
+	(pt 784 264)
+	(bus)
+)
+(connector
+	(pt 1064 240)
+	(pt 1064 216)
+)
+(connector
+	(pt 728 216)
+	(pt 1064 216)
+)
+(connector
+	(pt 784 280)
+	(pt 784 288)
+	(bus)
+)
+(connector
+	(pt 784 288)
+	(pt 824 288)
+	(bus)
+)
+(connector
+	(pt 464 184)
+	(pt 464 104)
+)
+(connector
+	(pt 1112 104)
+	(pt 464 104)
+)
+(connector
+	(pt 464 184)
 	(pt 504 184)
 )
-(junction (pt 1288 224))
-(junction (pt 744 232))
-(junction (pt 376 184))
+(connector
+	(pt 504 200)
+	(pt 408 200)
+)
+(connector
+	(pt 504 216)
+	(pt 408 216)
+	(bus)
+)
+(connector
+	(pt 408 200)
+	(pt 408 208)
+)
+(connector
+	(pt 408 216)
+	(pt 408 232)
+	(bus)
+)
+(connector
+	(pt 272 232)
+	(pt 408 232)
+	(bus)
+)
+(connector
+	(text "<<__$DEF_ALIAS7020>>" (rect 282 168 405 180)(font "Arial" )(invisible))
+	(pt 272 184)
+	(pt 464 184)
+)
+(connector
+	(text "<<__$DEF_ALIAS7022>>" (rect 282 192 405 204)(font "Arial" )(invisible))
+	(pt 272 208)
+	(pt 408 208)
+)
+(connector
+	(pt 1336 240)
+	(pt 1472 240)
+)
+(connector
+	(pt 1336 208)
+	(pt 1472 208)
+	(bus)
+)
+(connector
+	(pt 440 40)
+	(pt 1416 40)
+	(bus)
+)
+(connector
+	(pt 1416 224)
+	(pt 1416 40)
+	(bus)
+)
+(connector
+	(text "MIR[35..0]" (rect 1346 208 1397 220)(font "Arial" ))
+	(pt 1336 224)
+	(pt 1416 224)
+	(bus)
+)
+(connector
+	(pt 1416 224)
+	(pt 1704 224)
+	(bus)
+)
+(junction (pt 784 240))
+(junction (pt 464 184))
+(junction (pt 1416 224))
