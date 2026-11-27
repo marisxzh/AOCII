@@ -70,6 +70,8 @@ ARCHITECTURE SYN OF ram IS
 		clock_enable_output_a		: STRING;
 		clock_enable_output_b		: STRING;
 		indata_reg_b		: STRING;
+		init_file		: STRING;
+		init_file_layout		: STRING;
 		intended_device_family		: STRING;
 		lpm_type		: STRING;
 		numwords_a		: NATURAL;
@@ -114,6 +116,8 @@ BEGIN
 		clock_enable_output_a => "BYPASS",
 		clock_enable_output_b => "BYPASS",
 		indata_reg_b => "CLOCK0",
+		init_file => "RAM.mif",
+		init_file_layout => "PORT_A",
 		intended_device_family => "Cyclone II",
 		lpm_type => "altsyncram",
 		numwords_a => 1024,
@@ -159,7 +163,7 @@ END SYN;
 -- Retrieval info: PRIVATE: BYTE_ENABLE_A NUMERIC "0"
 -- Retrieval info: PRIVATE: BYTE_ENABLE_B NUMERIC "0"
 -- Retrieval info: PRIVATE: BYTE_SIZE NUMERIC "8"
--- Retrieval info: PRIVATE: BlankMemory NUMERIC "1"
+-- Retrieval info: PRIVATE: BlankMemory NUMERIC "0"
 -- Retrieval info: PRIVATE: CLOCK_ENABLE_INPUT_A NUMERIC "0"
 -- Retrieval info: PRIVATE: CLOCK_ENABLE_INPUT_B NUMERIC "0"
 -- Retrieval info: PRIVATE: CLOCK_ENABLE_OUTPUT_A NUMERIC "0"
@@ -184,7 +188,7 @@ END SYN;
 -- Retrieval info: PRIVATE: MAXIMUM_DEPTH NUMERIC "0"
 -- Retrieval info: PRIVATE: MEMSIZE NUMERIC "32768"
 -- Retrieval info: PRIVATE: MEM_IN_BITS NUMERIC "0"
--- Retrieval info: PRIVATE: MIFfilename STRING ""
+-- Retrieval info: PRIVATE: MIFfilename STRING "RAM.mif"
 -- Retrieval info: PRIVATE: OPERATION_MODE NUMERIC "3"
 -- Retrieval info: PRIVATE: OUTDATA_ACLR_B NUMERIC "0"
 -- Retrieval info: PRIVATE: OUTDATA_REG_B NUMERIC "0"
@@ -218,6 +222,8 @@ END SYN;
 -- Retrieval info: CONSTANT: CLOCK_ENABLE_OUTPUT_A STRING "BYPASS"
 -- Retrieval info: CONSTANT: CLOCK_ENABLE_OUTPUT_B STRING "BYPASS"
 -- Retrieval info: CONSTANT: INDATA_REG_B STRING "CLOCK0"
+-- Retrieval info: CONSTANT: INIT_FILE STRING "RAM.mif"
+-- Retrieval info: CONSTANT: INIT_FILE_LAYOUT STRING "PORT_A"
 -- Retrieval info: CONSTANT: INTENDED_DEVICE_FAMILY STRING "Cyclone II"
 -- Retrieval info: CONSTANT: LPM_TYPE STRING "altsyncram"
 -- Retrieval info: CONSTANT: NUMWORDS_A NUMERIC "1024"
@@ -257,6 +263,6 @@ END SYN;
 -- Retrieval info: GEN_FILE: TYPE_NORMAL RAM.vhd TRUE
 -- Retrieval info: GEN_FILE: TYPE_NORMAL RAM.inc FALSE
 -- Retrieval info: GEN_FILE: TYPE_NORMAL RAM.cmp TRUE
--- Retrieval info: GEN_FILE: TYPE_NORMAL RAM.bsf TRUE FALSE
+-- Retrieval info: GEN_FILE: TYPE_NORMAL RAM.bsf TRUE
 -- Retrieval info: GEN_FILE: TYPE_NORMAL RAM_inst.vhd FALSE
 -- Retrieval info: LIB_FILE: altera_mf
